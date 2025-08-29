@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2083c92775abf4d1c978a856c1419add {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2083c92775abf4d1c978a856c1419add" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2083c92775abf4d1c978a856c1419add = L.map(
+                "map_2083c92775abf4d1c978a856c1419add",
+                {
+                    center: [64.0, 15.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 5,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_2083c92775abf4d1c978a856c1419add);
+
+            
+
+        
+    
+            var tile_layer_e7c3c00895a550e2c85a3495a640ee97 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_2083c92775abf4d1c978a856c1419add);
+        
+    
+            var feature_group_3767d62c979e0c196380f56d8c4765fa = L.featureGroup(
+                {}
+            ).addTo(map_2083c92775abf4d1c978a856c1419add);
+        
+    
+            var polygon_b147060a73de442f4a95ecb2d1b2c644 = L.polygon(
+                [[68.45, 17.4], [68.45, 17.46], [68.42, 17.46], [68.42, 17.4]],
+                {"bubblingMouseEvents": true, "color": "gold", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3767d62c979e0c196380f56d8c4765fa);
+        
+    
+            polygon_b147060a73de442f4a95ecb2d1b2c644.bindTooltip(
+                `<div>
+                     Stargate Norway Campus
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d3ea3f60e206465a14c0cb3a50de8f0b = L.marker(
+                [68.435, 17.43],
+                {}
+            ).addTo(feature_group_3767d62c979e0c196380f56d8c4765fa);
+        
+    
+            var icon_b00d530f5a0cffd98b9e63f178ea6e6c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "star", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_d3ea3f60e206465a14c0cb3a50de8f0b.setIcon(icon_b00d530f5a0cffd98b9e63f178ea6e6c);
+        
+    
+        var popup_b253f817feafecce987f4127f4d9c48c = L.popup({"maxWidth": 280});
+
+        
+            var html_6dea64988bbc0864db5fed8d40da3029 = $(`<div id="html_6dea64988bbc0864db5fed8d40da3029" style="width: 100.0%; height: 100.0%;"><b>Stargate Norway</b><br>230 → 520 MW<br>~100,000 GPUs<br>First capacity 2025</div>`)[0];
+            popup_b253f817feafecce987f4127f4d9c48c.setContent(html_6dea64988bbc0864db5fed8d40da3029);
+        
+
+        marker_d3ea3f60e206465a14c0cb3a50de8f0b.bindPopup(popup_b253f817feafecce987f4127f4d9c48c)
+        ;
+
+        
+    
+    
+            marker_d3ea3f60e206465a14c0cb3a50de8f0b.bindTooltip(
+                `<div>
+                     Stargate Norway (AI Campus)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002 = L.featureGroup(
+                {}
+            ).addTo(map_2083c92775abf4d1c978a856c1419add);
+        
+    
+            var marker_a71bee0cac103156772fc3019cb99e64 = L.marker(
+                [68.3976, 17.7997],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_b3903184361524c1ca22514d0af62686 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_a71bee0cac103156772fc3019cb99e64.setIcon(icon_b3903184361524c1ca22514d0af62686);
+        
+    
+        var popup_6299e14cd18b4a1aa54f11d4ab61a880 = L.popup({"maxWidth": 280});
+
+        
+            var html_aebb1209ba9290e93bd0ec061110e264 = $(`<div id="html_aebb1209ba9290e93bd0ec061110e264" style="width: 100.0%; height: 100.0%;"><b>Sildvik Hydro</b><br>Hydro • ~63–65 MW</div>`)[0];
+            popup_6299e14cd18b4a1aa54f11d4ab61a880.setContent(html_aebb1209ba9290e93bd0ec061110e264);
+        
+
+        marker_a71bee0cac103156772fc3019cb99e64.bindPopup(popup_6299e14cd18b4a1aa54f11d4ab61a880)
+        ;
+
+        
+    
+    
+            marker_a71bee0cac103156772fc3019cb99e64.bindTooltip(
+                `<div>
+                     Sildvik Hydro: Hydro • ~63–65 MW
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_199051decbe1c80d70bc9d9334257556 = L.marker(
+                [68.4716, 17.6222],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_070ad1c7718c5767d1cdfea5de6722f4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_199051decbe1c80d70bc9d9334257556.setIcon(icon_070ad1c7718c5767d1cdfea5de6722f4);
+        
+    
+        var popup_a8355ad5306db1b670ede2f558729b2a = L.popup({"maxWidth": 280});
+
+        
+            var html_0a38055edbfa6fd0638c166837c88515 = $(`<div id="html_0a38055edbfa6fd0638c166837c88515" style="width: 100.0%; height: 100.0%;"><b>Nygårds Hydro</b><br>Hydro • ~25–75 MW</div>`)[0];
+            popup_a8355ad5306db1b670ede2f558729b2a.setContent(html_0a38055edbfa6fd0638c166837c88515);
+        
+
+        marker_199051decbe1c80d70bc9d9334257556.bindPopup(popup_a8355ad5306db1b670ede2f558729b2a)
+        ;
+
+        
+    
+    
+            marker_199051decbe1c80d70bc9d9334257556.bindTooltip(
+                `<div>
+                     Nygårds Hydro: Hydro • ~25–75 MW
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b39c961f51366f8f6922439e01767b70 = L.marker(
+                [68.5094, 17.8799],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_5bb991dd1d39cfe49aa69661a0d8f4fb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_b39c961f51366f8f6922439e01767b70.setIcon(icon_5bb991dd1d39cfe49aa69661a0d8f4fb);
+        
+    
+        var popup_8138d4988e9a8e843095cf037d148aea = L.popup({"maxWidth": 280});
+
+        
+            var html_419ab3512e81d3fbe95671d2affdd3cf = $(`<div id="html_419ab3512e81d3fbe95671d2affdd3cf" style="width: 100.0%; height: 100.0%;"><b>Nygårdsfjellet Wind</b><br>Wind • ~32 MW</div>`)[0];
+            popup_8138d4988e9a8e843095cf037d148aea.setContent(html_419ab3512e81d3fbe95671d2affdd3cf);
+        
+
+        marker_b39c961f51366f8f6922439e01767b70.bindPopup(popup_8138d4988e9a8e843095cf037d148aea)
+        ;
+
+        
+    
+    
+            marker_b39c961f51366f8f6922439e01767b70.bindTooltip(
+                `<div>
+                     Nygårdsfjellet Wind: Wind • ~32 MW
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_920051a2e9a5c44b8a37ea0c114805b7 = L.marker(
+                [68.1588, 17.5591],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_bb434e7ff25054dc397e5593c70fd712 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_920051a2e9a5c44b8a37ea0c114805b7.setIcon(icon_bb434e7ff25054dc397e5593c70fd712);
+        
+    
+        var popup_bf9afce1c0921bab32f2ea1a90a18225 = L.popup({"maxWidth": 280});
+
+        
+            var html_d3c359bc228df7e36edbb287b0a057f6 = $(`<div id="html_d3c359bc228df7e36edbb287b0a057f6" style="width: 100.0%; height: 100.0%;"><b>Ofoten Substation</b><br>420 kV Grid Node</div>`)[0];
+            popup_bf9afce1c0921bab32f2ea1a90a18225.setContent(html_d3c359bc228df7e36edbb287b0a057f6);
+        
+
+        marker_920051a2e9a5c44b8a37ea0c114805b7.bindPopup(popup_bf9afce1c0921bab32f2ea1a90a18225)
+        ;
+
+        
+    
+    
+            marker_920051a2e9a5c44b8a37ea0c114805b7.bindTooltip(
+                `<div>
+                     Ofoten Substation: 420 kV Grid Node
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d8d9cf3d4170fecf0b5e8481f0e9f43e = L.marker(
+                [66.9617, 19.8211],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_d03560d8e4777d0e24308697228861e4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_d8d9cf3d4170fecf0b5e8481f0e9f43e.setIcon(icon_d03560d8e4777d0e24308697228861e4);
+        
+    
+        var popup_d87e8b91c3ae591b15c6e4ddd9685813 = L.popup({"maxWidth": 280});
+
+        
+            var html_747f62090d5462b14b08661cce4e22ea = $(`<div id="html_747f62090d5462b14b08661cce4e22ea" style="width: 100.0%; height: 100.0%;"><b>Porjus Hydro</b><br>Hydro • ~480 MW</div>`)[0];
+            popup_d87e8b91c3ae591b15c6e4ddd9685813.setContent(html_747f62090d5462b14b08661cce4e22ea);
+        
+
+        marker_d8d9cf3d4170fecf0b5e8481f0e9f43e.bindPopup(popup_d87e8b91c3ae591b15c6e4ddd9685813)
+        ;
+
+        
+    
+    
+            marker_d8d9cf3d4170fecf0b5e8481f0e9f43e.bindTooltip(
+                `<div>
+                     Porjus Hydro: Hydro • ~480 MW
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4ea4752d48715a2f83be3531612720bf = L.marker(
+                [65.5848, 22.1547],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_fec0f0ae6aeeea2c35874590c3c196b9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_4ea4752d48715a2f83be3531612720bf.setIcon(icon_fec0f0ae6aeeea2c35874590c3c196b9);
+        
+    
+        var popup_db0b0a8547836683315040d5afbb318a = L.popup({"maxWidth": 280});
+
+        
+            var html_5c54149fd813c3c4f6ba482d6cf15834 = $(`<div id="html_5c54149fd813c3c4f6ba482d6cf15834" style="width: 100.0%; height: 100.0%;"><b>Luleå Grid Node</b><br>Major transmission hub</div>`)[0];
+            popup_db0b0a8547836683315040d5afbb318a.setContent(html_5c54149fd813c3c4f6ba482d6cf15834);
+        
+
+        marker_4ea4752d48715a2f83be3531612720bf.bindPopup(popup_db0b0a8547836683315040d5afbb318a)
+        ;
+
+        
+    
+    
+            marker_4ea4752d48715a2f83be3531612720bf.bindTooltip(
+                `<div>
+                     Luleå Grid Node: Major transmission hub
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8f0cc322c647b8fd23f64884d027fd99 = L.marker(
+                [61.2381, 21.4431],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_43c6bd16b0fe283c89c1a10934119348 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "purple", "prefix": "fa"}
+            );
+            marker_8f0cc322c647b8fd23f64884d027fd99.setIcon(icon_43c6bd16b0fe283c89c1a10934119348);
+        
+    
+        var popup_6d9627f7893f03ddfa947b35c52fac6b = L.popup({"maxWidth": 280});
+
+        
+            var html_50e08bb124521c6d6bd54dc78d4c6cd6 = $(`<div id="html_50e08bb124521c6d6bd54dc78d4c6cd6" style="width: 100.0%; height: 100.0%;"><b>Olkiluoto Nuclear</b><br>Nuclear • ~3,200 MW</div>`)[0];
+            popup_6d9627f7893f03ddfa947b35c52fac6b.setContent(html_50e08bb124521c6d6bd54dc78d4c6cd6);
+        
+
+        marker_8f0cc322c647b8fd23f64884d027fd99.bindPopup(popup_6d9627f7893f03ddfa947b35c52fac6b)
+        ;
+
+        
+    
+    
+            marker_8f0cc322c647b8fd23f64884d027fd99.bindTooltip(
+                `<div>
+                     Olkiluoto Nuclear: Nuclear • ~3,200 MW
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e51891eab937c29c3412025393529224 = L.marker(
+                [65.0121, 25.4651],
+                {}
+            ).addTo(feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002);
+        
+    
+            var icon_6856d8323e896775aadf0251d0fa59cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "bolt", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_e51891eab937c29c3412025393529224.setIcon(icon_6856d8323e896775aadf0251d0fa59cf);
+        
+    
+        var popup_1cbcc7deb6ae92fe80fa60eb1f7bbde7 = L.popup({"maxWidth": 280});
+
+        
+            var html_3909ae3116759a9ea72ca250f30d9328 = $(`<div id="html_3909ae3116759a9ea72ca250f30d9328" style="width: 100.0%; height: 100.0%;"><b>Oulu Substation</b><br>Regional grid hub</div>`)[0];
+            popup_1cbcc7deb6ae92fe80fa60eb1f7bbde7.setContent(html_3909ae3116759a9ea72ca250f30d9328);
+        
+
+        marker_e51891eab937c29c3412025393529224.bindPopup(popup_1cbcc7deb6ae92fe80fa60eb1f7bbde7)
+        ;
+
+        
+    
+    
+            marker_e51891eab937c29c3412025393529224.bindTooltip(
+                `<div>
+                     Oulu Substation: Regional grid hub
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_26e36b40b778f3306e9b2f72fa9c6535 = L.featureGroup(
+                {}
+            ).addTo(map_2083c92775abf4d1c978a856c1419add);
+        
+    
+            var marker_e9b581e1ef0e82b67ca4f8dd78650d37 = L.marker(
+                [63.418, 10.402],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_c7ce8369f568dde46da2683c3518657e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_e9b581e1ef0e82b67ca4f8dd78650d37.setIcon(icon_c7ce8369f568dde46da2683c3518657e);
+        
+    
+        var popup_ee16cfe16dac5ea5b1ab717c9c6986e6 = L.popup({"maxWidth": 280});
+
+        
+            var html_66e1ef9f45899bee3fa8c497548aa118 = $(`<div id="html_66e1ef9f45899bee3fa8c497548aa118" style="width: 100.0%; height: 100.0%;"><b>NTNU - Norwegian Univ. of Science & Tech</b><br>Trondheim • AI, Robotics, Energy Systems</div>`)[0];
+            popup_ee16cfe16dac5ea5b1ab717c9c6986e6.setContent(html_66e1ef9f45899bee3fa8c497548aa118);
+        
+
+        marker_e9b581e1ef0e82b67ca4f8dd78650d37.bindPopup(popup_ee16cfe16dac5ea5b1ab717c9c6986e6)
+        ;
+
+        
+    
+    
+            marker_e9b581e1ef0e82b67ca4f8dd78650d37.bindTooltip(
+                `<div>
+                     NTNU - Norwegian Univ. of Science & Tech
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_960d93880758930dba8d83e26ec5fe06 = L.marker(
+                [69.6828, 18.9553],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_5a82676b01d8f161467088b1e90d457d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_960d93880758930dba8d83e26ec5fe06.setIcon(icon_5a82676b01d8f161467088b1e90d457d);
+        
+    
+        var popup_a401929270fa88bc5f5f1831981170e9 = L.popup({"maxWidth": 280});
+
+        
+            var html_4b54e97d009c920e1a35701274afc6e8 = $(`<div id="html_4b54e97d009c920e1a35701274afc6e8" style="width: 100.0%; height: 100.0%;"><b>UiT The Arctic Univ. of Norway</b><br>Tromsø • AI + Arctic Tech</div>`)[0];
+            popup_a401929270fa88bc5f5f1831981170e9.setContent(html_4b54e97d009c920e1a35701274afc6e8);
+        
+
+        marker_960d93880758930dba8d83e26ec5fe06.bindPopup(popup_a401929270fa88bc5f5f1831981170e9)
+        ;
+
+        
+    
+    
+            marker_960d93880758930dba8d83e26ec5fe06.bindTooltip(
+                `<div>
+                     UiT The Arctic Univ. of Norway
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_44dcec48b33152f1afac7da1d7b9189a = L.marker(
+                [59.94, 10.721],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_6a29ecf503e3ff57660078e4943b7535 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_44dcec48b33152f1afac7da1d7b9189a.setIcon(icon_6a29ecf503e3ff57660078e4943b7535);
+        
+    
+        var popup_e1d53588d32848df406647cd14715d68 = L.popup({"maxWidth": 280});
+
+        
+            var html_b6c314104c24d9a4584ab0eafa03b402 = $(`<div id="html_b6c314104c24d9a4584ab0eafa03b402" style="width: 100.0%; height: 100.0%;"><b>University of Oslo (UiO)</b><br>Oslo • Informatics, AI research</div>`)[0];
+            popup_e1d53588d32848df406647cd14715d68.setContent(html_b6c314104c24d9a4584ab0eafa03b402);
+        
+
+        marker_44dcec48b33152f1afac7da1d7b9189a.bindPopup(popup_e1d53588d32848df406647cd14715d68)
+        ;
+
+        
+    
+    
+            marker_44dcec48b33152f1afac7da1d7b9189a.bindTooltip(
+                `<div>
+                     University of Oslo (UiO)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cbb24bea00bc390da42613a0240dd7e8 = L.marker(
+                [63.4305, 10.3951],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_4909f3724a076603a2b4441c58a7762e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_cbb24bea00bc390da42613a0240dd7e8.setIcon(icon_4909f3724a076603a2b4441c58a7762e);
+        
+    
+        var popup_4058e1688bd707f1d5a4324dc43abf18 = L.popup({"maxWidth": 280});
+
+        
+            var html_181e023fee12728eda86209f59e7b14a = $(`<div id="html_181e023fee12728eda86209f59e7b14a" style="width: 100.0%; height: 100.0%;"><b>SINTEF Research Institute</b><br>Trondheim • Applied AI, Energy R&D</div>`)[0];
+            popup_4058e1688bd707f1d5a4324dc43abf18.setContent(html_181e023fee12728eda86209f59e7b14a);
+        
+
+        marker_cbb24bea00bc390da42613a0240dd7e8.bindPopup(popup_4058e1688bd707f1d5a4324dc43abf18)
+        ;
+
+        
+    
+    
+            marker_cbb24bea00bc390da42613a0240dd7e8.bindTooltip(
+                `<div>
+                     SINTEF Research Institute
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_999dca1de8302d1a9635ec499089cd68 = L.marker(
+                [59.347, 18.073],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_96a37b9a5c33f1dc65e776a7b33c88f9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_999dca1de8302d1a9635ec499089cd68.setIcon(icon_96a37b9a5c33f1dc65e776a7b33c88f9);
+        
+    
+        var popup_cf074059ca8aae98b9c173204c14406e = L.popup({"maxWidth": 280});
+
+        
+            var html_13ce547c9d39dcbf4e2acce74cd3880c = $(`<div id="html_13ce547c9d39dcbf4e2acce74cd3880c" style="width: 100.0%; height: 100.0%;"><b>KTH Royal Institute of Technology</b><br>Stockholm • AI, ML, Robotics</div>`)[0];
+            popup_cf074059ca8aae98b9c173204c14406e.setContent(html_13ce547c9d39dcbf4e2acce74cd3880c);
+        
+
+        marker_999dca1de8302d1a9635ec499089cd68.bindPopup(popup_cf074059ca8aae98b9c173204c14406e)
+        ;
+
+        
+    
+    
+            marker_999dca1de8302d1a9635ec499089cd68.bindTooltip(
+                `<div>
+                     KTH Royal Institute of Technology
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_053cbf10469f232d81e851dcd3139b65 = L.marker(
+                [57.689, 11.975],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_7ada4c9431772fcddcf387c698ebce79 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_053cbf10469f232d81e851dcd3139b65.setIcon(icon_7ada4c9431772fcddcf387c698ebce79);
+        
+    
+        var popup_dc6ae02600335e0c2b51a6f643582519 = L.popup({"maxWidth": 280});
+
+        
+            var html_7ae1fc810aa3533914914139275c8f4b = $(`<div id="html_7ae1fc810aa3533914914139275c8f4b" style="width: 100.0%; height: 100.0%;"><b>Chalmers Univ. of Technology</b><br>Gothenburg • AI, Materials, Energy</div>`)[0];
+            popup_dc6ae02600335e0c2b51a6f643582519.setContent(html_7ae1fc810aa3533914914139275c8f4b);
+        
+
+        marker_053cbf10469f232d81e851dcd3139b65.bindPopup(popup_dc6ae02600335e0c2b51a6f643582519)
+        ;
+
+        
+    
+    
+            marker_053cbf10469f232d81e851dcd3139b65.bindTooltip(
+                `<div>
+                     Chalmers Univ. of Technology
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_aeddc3945a88894219079498f21aa9d2 = L.marker(
+                [57.7089, 11.9746],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_41e862243e87236b9c7bce17cb2fe673 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_aeddc3945a88894219079498f21aa9d2.setIcon(icon_41e862243e87236b9c7bce17cb2fe673);
+        
+    
+        var popup_2018e65940fb7cc1b924b8e41d63611b = L.popup({"maxWidth": 280});
+
+        
+            var html_67c6066155287e1621c3d1a0b2b2bbe6 = $(`<div id="html_67c6066155287e1621c3d1a0b2b2bbe6" style="width: 100.0%; height: 100.0%;"><b>RISE Research Institutes of Sweden</b><br>Gothenburg HQ • AI + Digital Systems</div>`)[0];
+            popup_2018e65940fb7cc1b924b8e41d63611b.setContent(html_67c6066155287e1621c3d1a0b2b2bbe6);
+        
+
+        marker_aeddc3945a88894219079498f21aa9d2.bindPopup(popup_2018e65940fb7cc1b924b8e41d63611b)
+        ;
+
+        
+    
+    
+            marker_aeddc3945a88894219079498f21aa9d2.bindTooltip(
+                `<div>
+                     RISE Research Institutes of Sweden
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7d1bb8924b1a684671670bb19d22cda9 = L.marker(
+                [60.185, 24.833],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_1aef6110590214186654a7ae6fba6c18 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_7d1bb8924b1a684671670bb19d22cda9.setIcon(icon_1aef6110590214186654a7ae6fba6c18);
+        
+    
+        var popup_69d09e806f50310ce9c46bbd2e395dc4 = L.popup({"maxWidth": 280});
+
+        
+            var html_6a9f3ddc8708c2586f56ab18f923bd6e = $(`<div id="html_6a9f3ddc8708c2586f56ab18f923bd6e" style="width: 100.0%; height: 100.0%;"><b>Aalto University</b><br>Espoo (Helsinki) • AI, Quantum, Computing</div>`)[0];
+            popup_69d09e806f50310ce9c46bbd2e395dc4.setContent(html_6a9f3ddc8708c2586f56ab18f923bd6e);
+        
+
+        marker_7d1bb8924b1a684671670bb19d22cda9.bindPopup(popup_69d09e806f50310ce9c46bbd2e395dc4)
+        ;
+
+        
+    
+    
+            marker_7d1bb8924b1a684671670bb19d22cda9.bindTooltip(
+                `<div>
+                     Aalto University
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2ec3b48a81f322d26f63d53ced9ca8bf = L.marker(
+                [60.19, 24.815],
+                {}
+            ).addTo(feature_group_26e36b40b778f3306e9b2f72fa9c6535);
+        
+    
+            var icon_475ffa879d82051daf6c9ce8ec338fb5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "university", "iconColor": "white", "markerColor": "darkblue", "prefix": "fa"}
+            );
+            marker_2ec3b48a81f322d26f63d53ced9ca8bf.setIcon(icon_475ffa879d82051daf6c9ce8ec338fb5);
+        
+    
+        var popup_33a6e427c00b7c80ab0431dcbc8555c6 = L.popup({"maxWidth": 280});
+
+        
+            var html_da78b6c19dc78b94cf65f98a016bc104 = $(`<div id="html_da78b6c19dc78b94cf65f98a016bc104" style="width: 100.0%; height: 100.0%;"><b>VTT Technical Research Centre of Finland</b><br>Espoo • AI, HPC, Energy R&D</div>`)[0];
+            popup_33a6e427c00b7c80ab0431dcbc8555c6.setContent(html_da78b6c19dc78b94cf65f98a016bc104);
+        
+
+        marker_2ec3b48a81f322d26f63d53ced9ca8bf.bindPopup(popup_33a6e427c00b7c80ab0431dcbc8555c6)
+        ;
+
+        
+    
+    
+            marker_2ec3b48a81f322d26f63d53ced9ca8bf.bindTooltip(
+                `<div>
+                     VTT Technical Research Centre of Finland
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_35c5efaeffcfcdefc478d2a91ede72b9 = L.featureGroup(
+                {}
+            ).addTo(map_2083c92775abf4d1c978a856c1419add);
+        
+    
+            var circle_marker_8cbfe713a3d3554ccda2d393010aafa1 = L.circleMarker(
+                [68.4383, 17.4383],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_6ce2c6d7c2b6484e7698e33a98586676 = L.popup({"maxWidth": 150});
+
+        
+            var html_85ea308caa54c4c1fbf92ffef76c463d = $(`<div id="html_85ea308caa54c4c1fbf92ffef76c463d" style="width: 100.0%; height: 100.0%;"><b>Narvik</b></div>`)[0];
+            popup_6ce2c6d7c2b6484e7698e33a98586676.setContent(html_85ea308caa54c4c1fbf92ffef76c463d);
+        
+
+        circle_marker_8cbfe713a3d3554ccda2d393010aafa1.bindPopup(popup_6ce2c6d7c2b6484e7698e33a98586676)
+        ;
+
+        
+    
+    
+            circle_marker_8cbfe713a3d3554ccda2d393010aafa1.bindTooltip(
+                `<div>
+                     Narvik
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e88821e92349b5d9079f601e7c6df0b6 = L.circleMarker(
+                [59.9139, 10.7522],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_efcdb063ab483d378034229b8e729a30 = L.popup({"maxWidth": 150});
+
+        
+            var html_8f2411ab3f7979df3ece081e8cba3f9f = $(`<div id="html_8f2411ab3f7979df3ece081e8cba3f9f" style="width: 100.0%; height: 100.0%;"><b>Oslo</b></div>`)[0];
+            popup_efcdb063ab483d378034229b8e729a30.setContent(html_8f2411ab3f7979df3ece081e8cba3f9f);
+        
+
+        circle_marker_e88821e92349b5d9079f601e7c6df0b6.bindPopup(popup_efcdb063ab483d378034229b8e729a30)
+        ;
+
+        
+    
+    
+            circle_marker_e88821e92349b5d9079f601e7c6df0b6.bindTooltip(
+                `<div>
+                     Oslo
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f12b0f70328fd707f78011472b7631bb = L.circleMarker(
+                [59.3293, 18.0686],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_a30129181707c607da5525d3bdcc11e0 = L.popup({"maxWidth": 150});
+
+        
+            var html_2d0d91e17170871857f6f31d2ccd6fad = $(`<div id="html_2d0d91e17170871857f6f31d2ccd6fad" style="width: 100.0%; height: 100.0%;"><b>Stockholm</b></div>`)[0];
+            popup_a30129181707c607da5525d3bdcc11e0.setContent(html_2d0d91e17170871857f6f31d2ccd6fad);
+        
+
+        circle_marker_f12b0f70328fd707f78011472b7631bb.bindPopup(popup_a30129181707c607da5525d3bdcc11e0)
+        ;
+
+        
+    
+    
+            circle_marker_f12b0f70328fd707f78011472b7631bb.bindTooltip(
+                `<div>
+                     Stockholm
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3284b4511defd43833cb4c2398a79b6d = L.circleMarker(
+                [55.6761, 12.5683],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_9746c81cb4fa568b0707cab59be30573 = L.popup({"maxWidth": 150});
+
+        
+            var html_e023e2b6647694db60e746a4a440e72d = $(`<div id="html_e023e2b6647694db60e746a4a440e72d" style="width: 100.0%; height: 100.0%;"><b>Copenhagen</b></div>`)[0];
+            popup_9746c81cb4fa568b0707cab59be30573.setContent(html_e023e2b6647694db60e746a4a440e72d);
+        
+
+        circle_marker_3284b4511defd43833cb4c2398a79b6d.bindPopup(popup_9746c81cb4fa568b0707cab59be30573)
+        ;
+
+        
+    
+    
+            circle_marker_3284b4511defd43833cb4c2398a79b6d.bindTooltip(
+                `<div>
+                     Copenhagen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_80cc137994437b5efacbcd116e5ed4de = L.circleMarker(
+                [60.1699, 24.9384],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_3c320d3b5487f2b16854002ec1d3c390 = L.popup({"maxWidth": 150});
+
+        
+            var html_b92c20fa6d462e265eb0d7a193595315 = $(`<div id="html_b92c20fa6d462e265eb0d7a193595315" style="width: 100.0%; height: 100.0%;"><b>Helsinki</b></div>`)[0];
+            popup_3c320d3b5487f2b16854002ec1d3c390.setContent(html_b92c20fa6d462e265eb0d7a193595315);
+        
+
+        circle_marker_80cc137994437b5efacbcd116e5ed4de.bindPopup(popup_3c320d3b5487f2b16854002ec1d3c390)
+        ;
+
+        
+    
+    
+            circle_marker_80cc137994437b5efacbcd116e5ed4de.bindTooltip(
+                `<div>
+                     Helsinki
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_73b16f3f3371c16679aa521c53d94722 = L.circleMarker(
+                [63.4305, 10.3951],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_dea7578f36015f7db770ff0b9fb1dc24 = L.popup({"maxWidth": 150});
+
+        
+            var html_23dd4efda71caea24b01b09832daa5f6 = $(`<div id="html_23dd4efda71caea24b01b09832daa5f6" style="width: 100.0%; height: 100.0%;"><b>Trondheim</b></div>`)[0];
+            popup_dea7578f36015f7db770ff0b9fb1dc24.setContent(html_23dd4efda71caea24b01b09832daa5f6);
+        
+
+        circle_marker_73b16f3f3371c16679aa521c53d94722.bindPopup(popup_dea7578f36015f7db770ff0b9fb1dc24)
+        ;
+
+        
+    
+    
+            circle_marker_73b16f3f3371c16679aa521c53d94722.bindTooltip(
+                `<div>
+                     Trondheim
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_8c5ae9490bc9d701cf612eae5ffc005a = L.circleMarker(
+                [60.3913, 5.3221],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_f33484944d4c5c7545541f81aa6e04d2 = L.popup({"maxWidth": 150});
+
+        
+            var html_30cf81ff8f26c48794eb9dabf3c59573 = $(`<div id="html_30cf81ff8f26c48794eb9dabf3c59573" style="width: 100.0%; height: 100.0%;"><b>Bergen</b></div>`)[0];
+            popup_f33484944d4c5c7545541f81aa6e04d2.setContent(html_30cf81ff8f26c48794eb9dabf3c59573);
+        
+
+        circle_marker_8c5ae9490bc9d701cf612eae5ffc005a.bindPopup(popup_f33484944d4c5c7545541f81aa6e04d2)
+        ;
+
+        
+    
+    
+            circle_marker_8c5ae9490bc9d701cf612eae5ffc005a.bindTooltip(
+                `<div>
+                     Bergen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ac01e584cddfa325f117284f1e82aae3 = L.circleMarker(
+                [69.6492, 18.9553],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_5704a26e06e8574717c89e8da35b198e = L.popup({"maxWidth": 150});
+
+        
+            var html_a06ccf5586c747ef8887f098e784b75c = $(`<div id="html_a06ccf5586c747ef8887f098e784b75c" style="width: 100.0%; height: 100.0%;"><b>Tromsø</b></div>`)[0];
+            popup_5704a26e06e8574717c89e8da35b198e.setContent(html_a06ccf5586c747ef8887f098e784b75c);
+        
+
+        circle_marker_ac01e584cddfa325f117284f1e82aae3.bindPopup(popup_5704a26e06e8574717c89e8da35b198e)
+        ;
+
+        
+    
+    
+            circle_marker_ac01e584cddfa325f117284f1e82aae3.bindTooltip(
+                `<div>
+                     Tromsø
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_dc768a9f3c0c827d6064aa9e3fa9ebb3 = L.circleMarker(
+                [57.7089, 11.9746],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_363d16ac6dd08f4254bb3a4ec4932ebc = L.popup({"maxWidth": 150});
+
+        
+            var html_2b356d2a933cbeabed109ba3a647ac12 = $(`<div id="html_2b356d2a933cbeabed109ba3a647ac12" style="width: 100.0%; height: 100.0%;"><b>Gothenburg</b></div>`)[0];
+            popup_363d16ac6dd08f4254bb3a4ec4932ebc.setContent(html_2b356d2a933cbeabed109ba3a647ac12);
+        
+
+        circle_marker_dc768a9f3c0c827d6064aa9e3fa9ebb3.bindPopup(popup_363d16ac6dd08f4254bb3a4ec4932ebc)
+        ;
+
+        
+    
+    
+            circle_marker_dc768a9f3c0c827d6064aa9e3fa9ebb3.bindTooltip(
+                `<div>
+                     Gothenburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ab412d469d483ed8dfe91a9b044ea4f6 = L.circleMarker(
+                [55.605, 13.0038],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_0122f4382a28d1754363bc87d1099f1a = L.popup({"maxWidth": 150});
+
+        
+            var html_ad22f94361c40cabdbfe38651758f3b7 = $(`<div id="html_ad22f94361c40cabdbfe38651758f3b7" style="width: 100.0%; height: 100.0%;"><b>Malmö</b></div>`)[0];
+            popup_0122f4382a28d1754363bc87d1099f1a.setContent(html_ad22f94361c40cabdbfe38651758f3b7);
+        
+
+        circle_marker_ab412d469d483ed8dfe91a9b044ea4f6.bindPopup(popup_0122f4382a28d1754363bc87d1099f1a)
+        ;
+
+        
+    
+    
+            circle_marker_ab412d469d483ed8dfe91a9b044ea4f6.bindTooltip(
+                `<div>
+                     Malmö
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_27c51863b4cd8270623d833658a5a046 = L.circleMarker(
+                [65.0121, 25.4651],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35c5efaeffcfcdefc478d2a91ede72b9);
+        
+    
+        var popup_60a18ab7a98a26b6296a5cb7ef673268 = L.popup({"maxWidth": 150});
+
+        
+            var html_8f28c72a0b5f1035daef2950fb724d26 = $(`<div id="html_8f28c72a0b5f1035daef2950fb724d26" style="width: 100.0%; height: 100.0%;"><b>Oulu</b></div>`)[0];
+            popup_60a18ab7a98a26b6296a5cb7ef673268.setContent(html_8f28c72a0b5f1035daef2950fb724d26);
+        
+
+        circle_marker_27c51863b4cd8270623d833658a5a046.bindPopup(popup_60a18ab7a98a26b6296a5cb7ef673268)
+        ;
+
+        
+    
+    
+            circle_marker_27c51863b4cd8270623d833658a5a046.bindTooltip(
+                `<div>
+                     Oulu
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_92077710ff9475d6c2e950b77404bb4b = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_e7c3c00895a550e2c85a3495a640ee97,
+                },
+                overlays :  {
+                    "Stargate Campus" : feature_group_3767d62c979e0c196380f56d8c4765fa,
+                    "Energy Sources" : feature_group_25c9b7f8151d2240ecdc5ff9e9e1f002,
+                    "Research \u0026 Universities" : feature_group_26e36b40b778f3306e9b2f72fa9c6535,
+                    "Major Cities" : feature_group_35c5efaeffcfcdefc478d2a91ede72b9,
+                },
+            };
+            L.control.layers(
+                layer_control_92077710ff9475d6c2e950b77404bb4b.base_layers,
+                layer_control_92077710ff9475d6c2e950b77404bb4b.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_2083c92775abf4d1c978a856c1419add);
+        
+</script>
+</html>
